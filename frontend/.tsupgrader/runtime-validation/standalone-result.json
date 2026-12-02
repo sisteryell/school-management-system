@@ -1,0 +1,186 @@
+{
+  "planHash": "e52a309b9fcddf4fc28542805630559d328997e911cd175ff05027d1e0b1208b",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-11-30T17:29:55.6115793Z",
+  "retryCount": 1,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 24983,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "typescript-no-emit",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "",
+        "durationMs": 5051
+      },
+      {
+        "name": "frontend-lint",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E frontend@0.1.0 lint\r\n\u003E eslint\r\n\r\n",
+        "durationMs": 7874
+      },
+      {
+        "name": "frontend-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E frontend@0.1.0 build\r\n\u003E next build\r\n\r\n\u25B2 Next.js 16.4.6 (Turbopack)\r\n\u2713 Running next.config.ts took 43ms\r\n- Cache Components enabled\r\n- Partial Prefetching enabled\r\n\r\n  Creating an optimized production build ...\r\n\u2713 Compiled successfully in 1163ms\r\n  Running TypeScript ...\r\n  Finished TypeScript in 3.3s ...\r\n  Collecting page data using 15 workers ...\r\n  Generating static pages using 15 workers (0/18) ...\r\n  Generating static pages using 15 workers (4/18) \r\n  Generating static pages using 15 workers (8/18) \r\n  Generating static pages using 15 workers (13/18) \r\n\u2713 Generating static pages using 15 workers (18/18) in 1076ms\r\n  Finalizing page optimization ...\r\n\r\nRoute (app)\r\n\u250C \u25D0 /\r\n\u251C \u25CB /_not-found\r\n\u251C \u25D0 /about\r\n\u251C \u25D0 /academics\r\n\u251C \u25D0 /admissions\r\n\u251C \u25D0 /announcements\r\n\u251C \u25D0 /contact\r\n\u251C \u25CB /dashboard\r\n\u251C \u25CB /dashboard/reports\r\n\u251C \u25CB /dashboard/website-content\r\n\u251C \u25D0 /events\r\n\u251C \u25D0 /facilities\r\n\u251C \u25CB /forgot-password\r\n\u251C \u25D0 /gallery\r\n\u251C \u25CB /login\r\n\u2514 \u25CB /reset-password\r\n\r\n\r\n\u25CB  (Static)             prerendered as static content\r\n\u25D0  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content\r\n\r\n",
+        "durationMs": 10717
+      },
+      {
+        "name": "home-page-responds",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022 class=\u0022geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__variable h-full antialiased\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 imageSrcSet=\u0022/_next/image?url=%2Fsheyn-logo.jpg\u0026amp;w=96\u0026amp;q=75 1x, /_next/image?url=%2Fsheyn-logo.jpg\u0026amp;w=256\u0026amp;q=75 2x\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 imageSrcSet=\u0022/_next/image?url=%2Fsheyn-logo.jpg\u0026amp;w=1080\u0026amp;q=75 1x, /_next/image?url=%2Fsheyn-logo.jpg\u0026amp;w=1920\u0026amp;q=75 2x\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/_next/static/chunks/%5Broot-of-the-server%5D__1jw7kl0uo37a8._.css\u0022 data-precedence=\u0022next_static/chunks/[root-of-the-server]__1jw7kl0uo37a8._.css\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022script\u0022 fetchPriority=\u0022low\u0022 href=\u0022/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_0oc3hfxhoz2c3._.js\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_090k2jmam7qwg.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/1q96_modules_next_dist_compiled_react-dom_cjs_react-dom_development_1sqry0_53krp4.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-dom_0grqycjrj6mju._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_164kp-67asdr9._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_compiled_1amofcmz--cdp._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_%40swc_helpers_cjs_1r9vbqwj2323d._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_1anvha4rlo79g._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/turbopack-_1nhx3glkvfrg4._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_1isf6nvq0kg33._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/_1renh8jkol77d._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_0d3n1zjw8-0bn._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/src_1xg-_a9rvcna_._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Cscript src=\u0022/_next/static/chunks/src_app_(public)_error_tsx_1d_9lrvx09883._.js\u0022 async=\u0022\u0022\u003E\u003C/script\u003E\u003Ctitle\u003ESHEYN INTERNATIONAL SCHOOL\u003C/title\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022SHEYN INTERNATIONAL SCHOOL in Jamshedpur. Pursuit of Excellence.\u0022/\u003E\u003Clink rel=\u0022icon\u0022 href=\u0022/favicon.ico?favicon.117ezoe8m31dk.ico\u0022 sizes=\u002248x48\u0022 type=\u0022image/x-icon\u0022/\u003E\u003Cmeta name=\u0022next-size-adjust\u0022 content=\u0022\u0022/\u003E\u003Cscript src=\u0022/_next/static/chunks/node_modules_next_dist_build_polyfills_polyfill-nomodule.js\u0022 noModule=\u0022\u0022\u003E\u003C/script\u003E\u003C/head\u003E\u003Cbody class=\u0022min-h-full flex flex-col\u0022\u003E\u003Cdiv hidden=\u0022\u0022\u003E\u003C!--$--\u003E\u003C!--/$--\u003E\u003C/div\u003E\u003C!--\u0026--\u003E\u003Cdiv class=\u0022min-h-screen bg-white text-stone-900\u0022\u003E\u003Cdiv class=\u0022hidden bg-red-950 text-xs text-white sm:block\u0022\u003E\u003Cdiv class=\u0022mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-2\u0022\u003E\u003Cspan\u003EJamshedpur, Jharkhand\u003C/span\u003E\u003Ca class=\u0022hover:text-amber-300\u0022 href=\u0022mailto:sheyninternationalkandra@gmail.com\u0022\u003Esheyninternationalkandra@gmail.com\u003C/a\u003E\u003C/div\u003E\u003C/div\u003E\u003Cheader class=\u0022sticky top-0 z-30 border-b border-amber-200/80 bg-white/95 backdrop-blur\u0022\u003E\u003Cdiv class=\u0022mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6\u0022\u003E\u003Ca aria-label=\u0022SHEYN INTERNATIONAL SCHOOL home\u0022 class=\u0022flex min-w-0 items-center gap-3\u0022 href=\u0022/\u0022\u003E\u003Cimg alt=\u0022SHEYN INTERNATIONAL SCHOOL emblem\u0022 width=\u002296\u0022 height=\u002296\u0022 decoding=\u0022async\u0022 data-nimg=\u00221\u0022 class=\u0022h-12 w-12 shrink-0 rounded-xl object-cover\u0022 style=\u0022color:transparent\u0022 srcSet=\u0022/_next/image?url=%2Fsheyn-logo.jpg\u0026amp;w=96\u0026amp;q=75 1x, /_next/image?url=%2Fsheyn-logo.jpg\u0026amp;w=256\u0026amp;q=75 2x\u0022 src=\u0022/_next/image?url=%2Fsheyn-logo.jpg\u0026amp;w=256\u0026amp;q=75\u0022/\u003E\u003Cspan class=\u0022min-w-0\u0022\u003E\u003Cspan class=\u0022block truncate text-sm font-extrabold tracking-wide text-re\n\u2026[truncated]",
+        "durationMs": 4551
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": ".....................                                                    [100%]\r\n============================== warnings summary ===============================\r\n.venv\\lib\\site-packages\\fastapi\\testclient.py:1\r\n  D:\\Skills\\PROJECTS\\school-management-system\\backend\\.venv\\lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using \u0060httpx\u0060 with \u0060starlette.testclient\u0060 is deprecated; install \u0060httpx2\u0060 instead.\r\n    from starlette.testclient import TestClient as TestClient  # noqa\r\n\r\ntests/test_auth.py::test_refresh_rotates_session_and_rejects_reuse\r\ntests/test_auth.py::test_refresh_rotates_session_and_rejects_reuse\r\ntests/test_auth.py::test_refresh_rotates_session_and_rejects_reuse\r\ntests/test_auth.py::test_refresh_rejects_invalid_csrf\r\ntests/test_auth.py::test_logout_revokes_access_and_refresh_tokens\r\ntests/test_auth.py::test_deactivation_revokes_user_sessions_and_audits_change\r\ntests/test_auth.py::test_password_reset_invalidates_existing_refresh_sessions\r\n  D:\\Skills\\PROJECTS\\school-management-system\\backend\\.venv\\lib\\site-packages\\starlette\\testclient.py:463: DeprecationWarning: Setting per-request cookies=\u003C...\u003E is being deprecated, because the expected behaviour on cookie persistence is ambiguous. Set cookies directly on the client instance instead.\r\n    return super().request(\r\n\r\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\r\n21 passed, 8 warnings in 10.95s\r\n",
+        "durationMs": 12559,
+        "testResults": {
+          "testFramework": "unknown",
+          "runnerDetectedFrom": "none",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      },
+      {
+        "name": "backend-ruff",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "All checks passed!\r\n",
+        "durationMs": 169
+      }
+    ],
+    "executions": [
+      {
+        "source": "setup[0]",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "ci"
+        ],
+        "cwd": "D:\\Skills\\PROJECTS\\school-management-system\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "typescript-no-emit",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npx.CMD",
+        "args": [
+          "tsc",
+          "--noEmit"
+        ],
+        "cwd": "D:\\Skills\\PROJECTS\\school-management-system\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "frontend-lint",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "D:\\Skills\\PROJECTS\\school-management-system\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "frontend-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "D:\\Skills\\PROJECTS\\school-management-system\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "home-page-responds",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev"
+        ],
+        "cwd": "D:\\Skills\\PROJECTS\\school-management-system\\frontend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "D:\\Skills\\PROJECTS\\school-management-system\\backend\\.venv\\Scripts\\python.exe",
+        "args": [
+          "-m",
+          "pytest",
+          "tests",
+          "-q"
+        ],
+        "cwd": "D:\\Skills\\PROJECTS\\school-management-system\\backend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "backend-ruff",
+        "resolvedExecutable": "D:\\Skills\\PROJECTS\\school-management-system\\backend\\.venv\\Scripts\\python.exe",
+        "args": [
+          "-m",
+          "ruff",
+          "check",
+          "app",
+          "tests"
+        ],
+        "cwd": "D:\\Skills\\PROJECTS\\school-management-system\\backend",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}
